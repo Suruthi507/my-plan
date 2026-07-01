@@ -1,0 +1,41 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 300 100">
+  <defs>
+    <linearGradient id="logGrad" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" style="stop-color:#7c3aed;stop-opacity:1" />
+      <stop offset="100%" style="stop-color:#3b82f6;stop-opacity:1" />
+    </linearGradient>
+  </defs>
+  
+  <!-- Calendar Icon -->
+  <g transform="translate(10, 10)">
+    <!-- Calendar border -->
+    <path d="M 5 8 L 40 8 Q 43 8 43 11 L 43 38 Q 43 41 40 41 L 5 41 Q 2 41 2 38 L 2 11 Q 2 8 5 8 Z" fill="url(#logGrad)" stroke="none"/>
+    
+    <!-- Calendar holes -->
+    <circle cx="12" cy="4" r="2.5" fill="url(#logGrad)"/>
+    <circle cx="35" cy="4" r="2.5" fill="url(#logGrad)"/>
+    
+    <!-- Inner white space -->
+    <path d="M 7 13 L 39 13 L 39 38 L 7 38 Z" fill="white"/>
+    
+    <!-- Checkmark -->
+    <g stroke="#001a4d" stroke-width="3.5" fill="none" stroke-linecap="round" stroke-linejoin="round">
+      <polyline points="12,22 18,28 30,16"/>
+    </g>
+    
+    <!-- Bell notification -->
+    <g fill="#001a4d">
+      <path d="M 32 25 Q 32 21 35 21 Q 38 21 38 25 L 38 31 Q 38 33 36 33 L 34 33 Q 32 33 32 31 Z"/>
+      <circle cx="35" cy="35" r="1.2"/>
+    </g>
+  </g>
+  
+  <!-- Text: myPlan -->
+  <g>
+    <!-- "my" in regular weight -->
+    <text x="65" y="55" font-family="Arial, sans-serif" font-size="32" font-weight="400" fill="#001a4d">my</text>
+    
+    <!-- "Plan" in bold -->
+    <text x="115" y="55" font-family="Arial, sans-serif" font-size="32" font-weight="700" fill="#001a4d">Plan</text>
+  </g>
+</svg>

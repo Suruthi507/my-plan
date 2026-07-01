@@ -1,0 +1,25 @@
+node_modules/
+.vite/
+dist/
+build/
+.env
+.env.local
+.DS_Store
+*.log
+.vscode/
+.idea/
+
+# Backend
+bin/
+obj/
+.vs/
+appsettings.Development.json
+*.db
+*.db-shm
+*.db-wal
+*.mdf
+*.ldf
+
+# OS
+Thumbs.db
+.env.*.local

@@ -1,0 +1,91 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>MyPlan - Connection Test</title>
+    <style>
+        body {
+            font-family: Arial, sans-serif;
+            padding: 40px;
+            background: #f0f0f0;
+        }
+        .container {
+            max-width: 600px;
+            margin: 0 auto;
+            background: white;
+            padding: 30px;
+            border-radius: 10px;
+            box-shadow: 0 2px 10px rgba(0,0,0,0.1);
+        }
+        h1 { color: #3b82f6; }
+        .status {
+            padding: 10px;
+            margin: 10px 0;
+            border-radius: 5px;
+        }
+        .success { background: #d4edda; color: #155724; }
+        .error { background: #f8d7da; color: #721c24; }
+        .info { background: #d1ecf1; color: #0c5460; }
+        code {
+            background: #f5f5f5;
+            padding: 10px;
+            border-radius: 5px;
+            display: block;
+            margin: 10px 0;
+        }
+        button {
+            background: #3b82f6;
+            color: white;
+            border: none;
+            padding: 10px 20px;
+            border-radius: 5px;
+            cursor: pointer;
+            margin: 5px;
+        }
+        button:hover { background: #2563eb; }
+    </style>
+</head>
+<body>
+    <div class="container">
+        <h1>🧪 MyPlan - Connection Test</h1>
+        
+        <h2>Server Status:</h2>
+        <div id="frontend" class="status info">Frontend: Testing...</div>
+        <div id="backend" class="status info">Backend: Testing...</div>
+        
+        <h2>Quick Links:</h2>
+        <button onclick="window.location.href='/'">📱 Go to MyPlan App</button>
+        <button onclick="window.location.href='http://localhost:5187/swagger'">📚 API Swagger Docs</button>
+        
+        <h2>Debug Info:</h2>
+        <code id="debug"></code>
+        
+        <button onclick="location.reload()">🔄 Refresh Test</button>
+    </div>
+
+    <script>
+        // Test Frontend
+        document.getElementById('frontend').innerHTML = 
+            '<strong>✅ Frontend: ONLINE</strong><br>You are viewing this on port 5173';
+        
+        // Test Backend
+        fetch('http://localhost:5187/api/tasks')
+            .then(r => {
+                document.getElementById('backend').innerHTML = 
+                    '<strong>✅ Backend: ONLINE</strong><br>API responding on port 5187';
+                document.getElementById('backend').className = 'status success';
+            })
+            .catch(e => {
+                document.getElementById('backend').innerHTML = 
+                    '<strong>❌ Backend: OFFLINE</strong><br>Cannot reach http://localhost:5187';
+                document.getElementById('backend').className = 'status error';
+            });
+        
+        // Debug Info
+        document.getElementById('debug').innerHTML = 
+            'Current URL: ' + window.location.href + '\n' +
+            'Hostname: ' + window.location.hostname + '\n' +
+            'Port: ' + window.location.port + '\n' +
+            'User Agent: ' + navigator.userAgent;
+    </script>
+</body>
+</html>

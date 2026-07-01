@@ -1,0 +1,29 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 100 100">
+  <defs>
+    <linearGradient id="grad" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" style="stop-color:#7c3aed;stop-opacity:1" />
+      <stop offset="100%" style="stop-color:#3b82f6;stop-opacity:1" />
+    </linearGradient>
+  </defs>
+  
+  <!-- Calendar border -->
+  <path d="M 15 20 L 85 20 Q 90 20 90 25 L 90 80 Q 90 85 85 85 L 15 85 Q 10 85 10 80 L 10 25 Q 10 20 15 20 Z" fill="url(#grad)" stroke="none"/>
+  
+  <!-- Calendar holes -->
+  <circle cx="25" cy="15" r="5" fill="url(#grad)"/>
+  <circle cx="75" cy="15" r="5" fill="url(#grad)"/>
+  
+  <!-- Inner white space -->
+  <path d="M 18 28 L 82 28 L 82 82 L 18 82 Z" fill="white"/>
+  
+  <!-- Checkmark -->
+  <g stroke="#001a4d" stroke-width="8" fill="none" stroke-linecap="round" stroke-linejoin="round">
+    <polyline points="28,50 42,64 62,38"/>
+  </g>
+  
+  <!-- Bell notification -->
+  <g fill="#001a4d">
+    <path d="M 68 58 Q 68 50 74 50 Q 80 50 80 58 L 80 68 Q 80 72 76 72 L 72 72 Q 68 72 68 68 Z"/>
+    <circle cx="74" cy="75" r="2.5"/>
+  </g>
+</svg>
